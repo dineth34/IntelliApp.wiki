@@ -1,0 +1,1 @@
+Our app collects Intertial Measurement Unit (IMU) sensor data for the smartphone and used those data to predict the trajectory of the phone in real-time.
